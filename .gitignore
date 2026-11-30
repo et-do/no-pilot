@@ -9,6 +9,9 @@ vendor/
 # Config overrides (user keeps their own, not committed)
 .no-pilot.yaml
 
+# Claude Code personal settings (never commit; may hold local hook experiments)
+.claude/settings.local.json
+
 # Editor
 .vscode/settings.json
 .idea/
